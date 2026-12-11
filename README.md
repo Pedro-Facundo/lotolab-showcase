@@ -1,5 +1,7 @@
 # LotoLab
 
+[![tests](https://github.com/Pedro-Facundo/lotolab-showcase/actions/workflows/tests.yml/badge.svg)](https://github.com/Pedro-Facundo/lotolab-showcase/actions/workflows/tests.yml)
+
 > **EN:** A quantitative research lab that tests lottery-prediction hypotheses against chance with scientific rigor — walk-forward backtesting without data leakage, statistical-power gates, Monte Carlo significance, and an auditable ledger of predictions frozen *before* each draw. This is a **public showcase** of the engineering and scientific framework; the proprietary predictive models are intentionally not included (see [What is not here](#o-que-não-está-aqui)).
 
 LotoLab é um laboratório quantitativo de loterias. Ele mede sinais, testa hipóteses **contra o acaso** e mantém um histórico auditável de previsões feitas **antes** dos sorteios. A primeira modalidade estudada é a Lotofácil.
