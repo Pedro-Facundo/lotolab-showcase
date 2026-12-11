@@ -1,0 +1,30 @@
+LotoLab — Proprietary, source-available for evaluation
+Copyright (c) 2026 Pedro Facundo. All rights reserved.
+
+This source code is made public for a single purpose: to let people read,
+evaluate and discuss the author's work (for example, recruiters and engineers
+reviewing a portfolio).
+
+You MAY:
+  - view and read this source code;
+  - clone it locally for the sole purpose of reading, running and evaluating it;
+  - open issues and discussions with feedback or questions.
+
+You MAY NOT, without prior written permission from the author:
+  - copy, reproduce or reuse this code or any substantial part of it in another
+    project, product or service;
+  - modify it and redistribute the result;
+  - distribute, sublicense, sell or host it;
+  - use it, in whole or in part, for commercial purposes;
+  - train machine-learning models on it.
+
+No open-source license is granted. No patent or trademark rights are granted.
+This repository is a curated public excerpt: the project's proprietary
+predictive models, feature engineering and research protocols are not included
+and remain the private property of the author.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+For any use beyond reading and evaluation, contact the author.

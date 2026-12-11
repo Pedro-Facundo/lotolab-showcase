@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Discussões
+    url: ../../discussions
+    about: Para conversas abertas, dúvidas gerais e ideias que não são bem uma Issue.

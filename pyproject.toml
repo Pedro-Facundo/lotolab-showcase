@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lotolab"
+version = "0.1.0"
+description = "Laboratório quantitativo de loterias "
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.32,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9",
+  "httpx>=0.28.1,<1",
+  "jsonschema>=4.23,<5",
+]
+api = [
+  "fastapi>=0.141,<1",
+  "uvicorn>=0.52,<1",
+]
+
+[project.scripts]
+lotolab = "lotolab.cli:main"
+lotolab-benchmark = "lotolab.experiments.cli:main"
+lotolab-suite = "lotolab.experiments.suite_cli:main"
+lotolab-suite-evaluate = "lotolab.evaluation.suite_cli:main"
+lotolab-promotion = "lotolab.evaluation.promotion_cli:main"
+lotolab-gate = "lotolab.evaluation.gate_cli:main"
+lotolab-power = "lotolab.evaluation.power_cli:main"
+lotolab-features = "lotolab.statistics.registry_cli:main"
+lotolab-crowd-diagnostics = "lotolab.crowd.diagnostics_cli:main"
+lotolab-portfolio-benchmark = "lotolab.portfolio.benchmark_cli:main"
+lotolab-research-plan = "lotolab.research.plan_cli:main"
+lotolab-source-probe = "lotolab.ingestion.source_probe_cli:main"
+lotolab-schema = "lotolab.storage.migrations:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

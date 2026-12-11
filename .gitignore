@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv
+.venv/
+.venvs/
+.releases/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Runtime data
+/data/
+/runtime/
+/logs/
+/backups/
+/rehearsal/
+
+# Generated reports and simulations
+/reports/generated/
+/artifacts/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+
+# bancos locais / testes de fumaça
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
